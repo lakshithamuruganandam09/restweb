@@ -1,0 +1,63 @@
+body {
+ 
+  background-image:  url("background2.png");
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+}
+
+.navbar {
+  background-color:aliceblue;
+  border: 2px solid black;
+  width: 600px;
+  float: right;
+  text-align: center;
+  padding: 15px;
+}
+
+.navbar a {
+  color: purple;
+  margin: 0 20px;
+  font-size: 18px;
+}
+
+h1 {
+  color:whitesmoke;
+  font-size: 60px;
+  clear: both;
+  padding-top: 40px;
+}
+
+.member {
+  background-color:coral;
+  width: 200px;
+  display: inline-block;
+  text-align: center;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  vertical-align: top;
+}
+
+.member img {
+  width: 170px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.member h3 {
+  margin-top: 15px;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0%;
+  background-color: gray;
+  text-align: center;
+  padding: 5px;
+  margin-top: 30px;
+  clear: both;
+  width: 100%;
+  left: 0%;
+}
