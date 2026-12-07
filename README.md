@@ -293,7 +293,7 @@ admin.html
   </div>
   <div class="member">
     <img src="Samantha.png" alt="samantha">
-    <h3>Dhoni</h3>
+    <h3>Samantha</h3>
     <p>HR Manager</p>
   </div>
   <div class="member">
@@ -464,9 +464,9 @@ p {
 ## OUTPUT:
 ![alt text](<Screenshot (49).png>)
 ![alt text](<Screenshot (50).png>)
-![alt text](<Screenshot (51).png>)
-![alt text](<Screenshot (52).png>)
 
+![alt text](<Screenshot (52).png>)
+![alt text](<Screenshot (53).png>)
 
 
 ## RESULT:
